@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Cards with Flip Animation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="images/Image_fx (1).png" alt="Profile 1">
+                    <h3>Micheal Johnson</h3>
+                    <p>Frontend Developer</p>
+                    <div class="bio">
+                        <p>Passionate about crafting beautiful and responsive web interfaces using modern JavaScript frameworks.</p>
+                    </div>
+                    <div class="button">
+                        <button class="btn1">Follow</button>
+                        <button class="btn2">Message</button>
+                    </div>
+                </div>
+
+                <div class="card-back">
+                    <img src="images/Image_fx (1).png" alt="Profile 1 Back">
+                    <h3>About</h3>
+                    <p style="color: whitesmoke;">With 5+ years of experience in web development, I specialize in React, Vue, and modern CSS frameworks. I love collaborating with teams to deliver scalable solutions.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="images/Image_fx (2).png" alt="Profile 2">
+                    <h3>Quig Isaac</h3>
+                    <p>Frontend Developer</p>
+                    <div class="bio">
+                        <p>Creative developer focused on UI/UX design and interactive web experiences with attention to detail.</p>
+                    </div>
+                    <div class="button">
+                        <button class="btn1">Follow</button>
+                        <button class="btn2">Message</button>
+                    </div>
+                </div>
+
+                <div class="card-back">
+                    <img src="images/Image_fx (2).png" alt="Profile 2 Back">
+                    <h3>About</h3>
+                    <p style="color: whitesmoke;">Skilled in HTML5, CSS3, and JavaScript. I create responsive designs that work seamlessly across all devices. Always learning new technologies and best practices.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="images/Image_fx (3).png" alt="Profile 3">
+                    <h3>John Smith</h3>
+                    <p>Backend Developer</p>
+                    <div class="bio">
+                        <p>Expert in server-side development with Python, Node.js, and database optimization. Building robust APIs and scalable architectures.</p>
+                    </div>
+                    <div class="button">
+                        <button class="btn1">Follow</button>
+                        <button class="btn2">Message</button>
+                    </div>
+                </div>
+
+                <div class="card-back">
+                    <img src="images/Image_fx (3).png" alt="Profile 3 Back">
+                    <h3>About</h3>
+                    <p style="color: whitesmoke;">10+ years in backend development. Proficient in microservices architecture, cloud deployment, and system design. Committed to writing clean, maintainable code.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('flip');
+            });
+        });
+        // Prevent flipping when clicking the Follow/Message buttons
+        document.querySelectorAll('.button button').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+            });
+        });
+    </script>
+    
+</body>
+</html>
